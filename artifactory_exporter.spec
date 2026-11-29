@@ -4,8 +4,8 @@
 
 Name: artifactory_exporter
 Version: 1.16.1
-Release: 1%{?dist}
-Summary: Prometheus exporter for JFrog Artifactory stats.
+Release: 2%{?dist}
+Summary: Prometheus exporter for JFrog Artifactory metrics
 License: ASL 2.0
 URL:     https://github.com/peimanja/artifactory_exporter
 
@@ -54,5 +54,8 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Apr 02 2026 Ivan Garcia <igarcia@cloudox.org> - 1.16.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 1.16.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Normalize spec summary and changelog
+* Thu Apr 02 2026 Ivan Garcia <igarcia@cloudox.org> - 1.16.1-1
 - Initial packaging for the 1.16.1 branch
