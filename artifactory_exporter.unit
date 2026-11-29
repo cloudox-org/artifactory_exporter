@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Prometheus exporter for JFrog Artifactory stats.
+Description=Prometheus exporter for JFrog Artifactory metrics
 Documentation=https://github.com/peimanja/artifactory_exporter
 After=network.target
 
